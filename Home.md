@@ -8,7 +8,6 @@
    * .github
    * .idea
    * Doctor
-   * favicon
    * img
    * Patient
    * Tests
@@ -24,3 +23,20 @@
 
 * .idea:
   * .gitgnore, MobiDoc Website.iml, modules.xml, vcs.xml
+
+* Doctor:
+  * Appointments.html, consultations.html, home.html, profile.html
+  * AppointmentTypes: CompletedAppointments.html, PendingAppointments.html, RejectedAppointments.html
+  * images: bg.jpg, bg1.jpg
+  * scripts: Appointment.js, CompleteAppointment.js, Home.js, PendingAppointment.js, profile.js, RejectedAppointment.js
+  * styles: appointments.css, Nav_bar_css, profile.css
+
+* img:
+  * bg.jpg, bg_t.jpg, log.svg, patient.svg, register.svg, temp.jpg, temp.png
+
+* Patient:
+  * appointments.html, bookAppointments.css, booking.html, home.html, profile.html
+  * AppointmentTypes: AcceptedAppointments.html, CompletedAppointments.html, PendingAppointments.html, RejectedAppointments.html
+  * images: doc_patient.png, pic.jpg, pic2.png
+  * AcceptedAppointment.js, CompletedAppointments.js, HomePatient.js, PatientProfile.js, PendingAppointment.js, RejectedAppointment.js
+  * styles: appointment.css, nav_bar.css, profile.css

@@ -40,3 +40,6 @@
   * images: doc_patient.png, pic.jpg, pic2.png
   * AcceptedAppointment.js, CompletedAppointments.js, HomePatient.js, PatientProfile.js, PendingAppointment.js, RejectedAppointment.js
   * styles: appointment.css, nav_bar.css, profile.css
+
+* Tests:
+  * Doctor_appointments.test.js, Doctor_complete_appointments.js, Doctor_home.test.js, Doctor_PendingAppointments.test.js, Doctor_profile.test.js, Doctor_rejected_appointments.test.js, Patient_accepted_appointment.test.js, Patient_home.test.js, Patient_pending_appointment.test.js, Patient_profile.test.js, Patient_rejected_appointment.js, Patient.complete_appointments.test.js, register.test.js

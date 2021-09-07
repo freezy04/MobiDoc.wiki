@@ -62,3 +62,7 @@ A sequence diagram is a type of interaction diagram because it describes how—
 <img src = "https://drive.google.com/uc?export=view&id=186ngwLdO68lhG3qZ8YnHLSOm2RJb6t-7" width = "50%" height = "50%" />
 
 Deployment diagrams are used to visualize the topology of the physical components of a system, where the software components are deployed. These diagrams are used to describe the static deployment view of a system. They consist of nodes and their relationships. Deployment diagrams are important for visualizing, specifying, and documenting embedded, client/server, and distributed systems and also for managing executable systems through forward and reverse engineering. A deployment diagram is just a special kind of class diagram, which focuses on a system's nodes. Graphically, a deployment diagram is a collection of vertices and arcs. Deployment diagrams commonly contain Nodes and other Notations such as dependency, association relationships as well as notes and constraints.
+
+# **Use Case**
+
+<img src = "https://drive.google.com/uc?export=view&id=1c2YJ3et1lkbwLGcK5dxZwzS4vj2al4SC" width = "50%" height = "50%" />

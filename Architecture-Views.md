@@ -43,6 +43,11 @@ Activity Diagrams are used to illustrate the flow of control in a system and ref
 <img src = "https://drive.google.com/uc?export=view&id=1rxzuB6grNwJfH6_nwpJwEooP-ST0LP02" width = "50%" height = "50%" />
 
 
+</br>
+</br>
+</br>
+</br>
+
 **Registration**
 
 <img src = "https://drive.google.com/uc?export=view&id=1TL7lPlLiNb08mGyMRT7l9Bjz2QWj7wq0" width = "50%" height = "50%" />
@@ -54,7 +59,6 @@ A sequence diagram is a type of interaction diagram because it describes how—
 
 ### *Deployment Diagram*
 
-
-<img src = "https://drive.google.com/uc?export=view&id=1TL7lPlLiNb08mGyMRT7l9Bjz2QWj7wq0" width = "50%" height = "50%" />
+<img src = "https://drive.google.com/uc?export=view&id=186ngwLdO68lhG3qZ8YnHLSOm2RJb6t-7" width = "50%" height = "50%" />
 
 Deployment diagrams are used to visualize the topology of the physical components of a system, where the software components are deployed. These diagrams are used to describe the static deployment view of a system. They consist of nodes and their relationships. Deployment diagrams are important for visualizing, specifying, and documenting embedded, client/server, and distributed systems and also for managing executable systems through forward and reverse engineering. A deployment diagram is just a special kind of class diagram, which focuses on a system's nodes. Graphically, a deployment diagram is a collection of vertices and arcs. Deployment diagrams commonly contain Nodes and other Notations such as dependency, association relationships as well as notes and constraints.

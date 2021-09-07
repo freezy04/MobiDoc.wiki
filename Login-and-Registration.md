@@ -1,4 +1,16 @@
-<img src = "https://drive.google.com/uc?export=view&id=1KIFVYVUveo1qnRQoeA4PdIxAZE4woN6O" width = "50%" height = "50%" />
+**Login**
+
+<img src = "https://drive.google.com/uc?export=view&id=1lE9J7_X_R4aB-KU6nuX1GEuRlk4Rp_KE" width = "50%" height = "50%" />
+<br/>
+<br/>
+
+**Registration**
+
+<img src = "https://drive.google.com/uc?export=view&id=1I74CM-X2nw3bU-3FNduhEYeEgi-SXawS" width = "50%" height = "50%" />
+<br/>
+<br/>
+
+<img src = "https://drive.google.com/uc?export=view&id=1PkL_1vUGMdYAvenljTHaey_TaQUvgTkO" width = "50%" height = "50%" />
 
 <br/>
 <br/>

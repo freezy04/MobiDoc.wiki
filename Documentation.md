@@ -178,5 +178,6 @@ Minutes
 
 
 
-4. [Daily Scrum] https://drive.google.com/file/d/18vYIMQcEosEKrKy_NZMlIKME2-WIB-b1/view?usp=sharing
+
+ [Daily Scrum] https://drive.google.com/file/d/18vYIMQcEosEKrKy_NZMlIKME2-WIB-b1/view?usp=sharing
 

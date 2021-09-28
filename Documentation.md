@@ -151,7 +151,7 @@ Outcome:
 Rylan Perumal confirmed that everything was good. 
 
 Action Items:
-1. Fix minor bugs
+- Fix minor bugs
 
 
 
@@ -175,6 +175,7 @@ Response + action plan.
 Minutes
 1. Nthabiseng Mabetlela briefly spoke about the collective feedback from teammates.
 2. Sprint 2 was an improvement from Sprint 1.
+
 
 
 4. [Daily Scrum] https://drive.google.com/file/d/18vYIMQcEosEKrKy_NZMlIKME2-WIB-b1/view?usp=sharing

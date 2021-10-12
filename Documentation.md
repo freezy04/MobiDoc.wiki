@@ -181,3 +181,131 @@ Minutes
 
  [Daily Scrum] https://drive.google.com/file/d/18vYIMQcEosEKrKy_NZMlIKME2-WIB-b1/view?usp=sharing
 
+
+**SPRINT 3**
+
+1. Backlog Refinement Meeting 
+
+Team Backlog Refinement Meeting 
+
+Date: 29 September 2021
+Time: 15h00 - 15h30
+
+Project: Mobile Patient Tracker -- website version
+Github: https://github.com/freezy04/MobiDoc
+Taiga: https://tree.taiga.io/project/gabetidy-runtime-terror-16/timeline 
+
+Agenda
+Reflecting back on Sprint 2
+Recalling the list of PBIs that our client gave us in the Sprint Planning meeting
+Delegating tasks on Taiga
+
+Minutes
+1. Nthabiseng said the greeting
+2. Team filtered out the PBIs and picked only a  select few
+
+Action Items
+
+### Website User Interface
+ 
+Calendar User Interface 
+Upcoming Appointments Cardviews
+
+### General Website Functionalities
+ 
+Rejected and Accepted appointments ,Pending are removed 
+Missed and Upcoming Appointments are added in its place 
+Validation of all added fields 
+Home Page should display upcoming appointments only 
+New Page for Doctor ‘set up appointment details’
+
+Doctor:
+
+The Doctor is able to specify a Date range of availability 
+Within that date range the doctor is also able to select the Days of availability
+Within those days the doctor specifies a time-range for the days 
+Within those time-ranges a Doctor either chooses 30 / 1hr intervals to for the appointments
+The Doctor should receive email notifications of appointments.
+The Doctor does not manually accept or reject appointments
+The Doctor completes the appointment
+If the Consultation Form is not filled out and it is past the date of appointment , then the Appointment status changes to missed
+
+	Patient:
+
+The Patient is able to search for a Doctor ( search bar functionality ) (1)
+The Patient is able to select a Doctor 
+Once selecting the doctor , the Patient is then shown the availability of the Doctor ( the days -> time ) and is able to book directly into the calendar of the doctor.
+The Patient should see a calendar pop-up for the specific Doctor
+
+**2. Sprint Planning Meeting**
+
+SDP Sprint Planning Meeting w Rylan
+
+Date: 27 September 2021
+Time: 12h00 - 12h30
+
+Project: Mobile Patient Tracker -- website version
+Github: https://github.com/freezy04/MobiDoc
+Taiga: https://tree.taiga.io/project/gabetidy-runtime-terror-16/timeline 
+
+Agenda
+Greetings and a brief talk about sprint 1
+List of PBIs for Sprint 2
+
+
+Minutes
+Rylan Perumal listed the PBIs that need to be completed for this sprint. 
+Change booking system so doctors choose when they are available (think Calendly)
+
+**3. Sprint Review Meeting **
+
+SDP Sprint Review Meeting w Rylan
+
+Date: 11 October 2021
+Time: 13h00 - 13h30
+
+Project: Mobile Patient Tracker -- website version
+Github: https://github.com/freezy04/MobiDoc
+Taiga: https://tree.taiga.io/project/gabetidy-runtime-terror-16/timeline 
+
+
+Agenda
+Brief introduction 
+Presentation of work done so far
+
+
+Minutes
+Nthabiseng Mabetlela gave a brief introduction to the project.
+Gabriel Tidy began the presentation. 
+
+Outcome:
+Rylan Perumal confirmed that everything was good. 
+
+Action Items:
+- Fix minor bugs
+
+
+**4. Sprint Retrospective Meeting**
+
+
+SDP Sprint Retrospective Meeting w Team
+
+Date: 11 October 2021
+Time: 13h30 - 14h00
+
+Project: Mobile Patient Tracker -- website version
+Github: https://github.com/freezy04/MobiDoc
+Taiga: https://tree.taiga.io/project/gabetidy-runtime-terror-16/timeline 
+
+
+Agenda
+Handing out Google Doc feedback forms.
+Response + action plan.
+
+Minutes
+1. Nthabiseng Mabetlela briefly spoke about the collective feedback from teammates.
+
+
+
+ [Daily Scrum] https://drive.google.com/file/d/1Pwx3XJfQA1NRwDp2KC3X-ea4W-FYQXEM/view?usp=sharing
+

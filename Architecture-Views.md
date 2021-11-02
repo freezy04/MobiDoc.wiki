@@ -24,7 +24,7 @@ A class diagram is a type of UML design that falls under Structural Diagrams und
 
 ### *Component Diagram*
 
-<img src = "https://drive.google.com/uc?export=view&id=1oy3zL0F03kbXZOHfiySt_pqimNrT8pp_" width = "50%" height = "50%" />
+<img src = "https://drive.google.com/uc?export=view&id=16Wv49rF0vCHh_FqpwLEPAyOP9iGHoOY5" width = "50%" height = "50%" />
 
 A component diagram, also known as a UML component diagram, describes the organization and wiring of the physical components in a system. Component diagrams are often drawn to help model implementation details and double-check that every aspect of the system's required functions is covered by planned development
 

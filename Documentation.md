@@ -378,8 +378,6 @@ Clicking enter key when logging in and registering
 
 ## 3. Sprint Review Meeting
 
-## 3. Sprint Review Meeting
-
 SDP Sprint Review Meeting w Rylan
 
 Date: 29 October 2021

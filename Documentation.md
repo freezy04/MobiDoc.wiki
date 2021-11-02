@@ -9,16 +9,17 @@ The bookmarks contain the following;
 * Sprint Retrospective Meetings – minutes
 * Requirement Analysis Document
 
-1. Backlog Refinement Meeting 
+# **Sprint 1**
+
+## 1. Backlog Refinement Meeting 
 
  BACKLOG REFINEMENT MEETING
 
-Date: 31 August 2021 
+Date: 31 August 2021
 
 Time: 11h30 - 12h00
 
  AGENDA 
-
 
 1. Backlog refinement meeting -- adding 2 or 3 user stories 
 
@@ -33,16 +34,16 @@ Scheduling Sprint Review Meeting with Rylan.
 Refining the remaining backlog items.
 
 
-**Sprint 1 Documents**
+**Meetings**
 
 2. [Sprint Planning Meeting](https://docs.google.com/document/d/1W7VRXxTWeieVgh8tH-wF3oLBQFBj4Fj5ZbsvmNkZ6Uc/edit?usp=sharing)
 3. [Sprint Review Meeting](https://docs.google.com/document/d/1c087cUz6O0r4IjwsSDcYjxfU_FG6988UKbO4kG3YvKo/edit?usp=sharing)
 4. [Daily Scrum](https://drive.google.com/file/d/16fGZcKtcfkx9Q9moZFVoC7FBCLYQEBNU/view?usp=sharing)
 
 
-**Sprint 2 Documents**
+# **Sprint 2**
 
-1. Backlog Refinement Meeting 
+## 1. Backlog Refinement Meeting 
 
 Team Backlog Refinement Meeting 
 
@@ -106,7 +107,7 @@ Set up consultations Interface
 Log in on any page interface 
 Fix Appointment views hover effect not being visible
 
-2. Sprint Planning Meeting
+## 2. Sprint Planning Meeting
 
 SDP Sprint Planning Meeting w Rylan
 
@@ -126,7 +127,7 @@ Minutes
 Rylan Perumal listed the PBIs that need to be completed for this sprint. 
 Change booking system so doctors choose when they are available (think Calendly)
 
-3. Sprint Review Meeting 
+## 3. Sprint Review Meeting 
 
 SDP Sprint Review Meeting w Rylan
 
@@ -155,7 +156,7 @@ Action Items:
 
 
 
-3. Sprint Retrospective Meeting
+## 4. Sprint Retrospective Meeting
 
 
 SDP Sprint Retrospective Meeting w Team
@@ -176,15 +177,13 @@ Minutes
 1. Nthabiseng Mabetlela briefly spoke about the collective feedback from teammates.
 2. Sprint 2 was an improvement from Sprint 1.
 
+## Daily Scrum
+https://drive.google.com/file/d/18vYIMQcEosEKrKy_NZMlIKME2-WIB-b1/view?usp=sharing
 
 
+# **SPRINT 3**
 
- [Daily Scrum] https://drive.google.com/file/d/18vYIMQcEosEKrKy_NZMlIKME2-WIB-b1/view?usp=sharing
-
-
-**SPRINT 3**
-
-1. Backlog Refinement Meeting 
+## 1. Backlog Refinement Meeting 
 
 Team Backlog Refinement Meeting 
 
@@ -228,16 +227,14 @@ Within those time-ranges a Doctor either chooses 30 / 1hr intervals to for the a
 The Doctor should receive email notifications of appointments.
 The Doctor does not manually accept or reject appointments
 The Doctor completes the appointment
-If the Consultation Form is not filled out and it is past the date of appointment , then the Appointment status changes to missed
-
-	Patient:
+If the Consultation Form is not filled out and it is past the date of appointment, then the Appointment status changes to missed
 
 The Patient is able to search for a Doctor ( search bar functionality ) (1)
 The Patient is able to select a Doctor 
 Once selecting the doctor , the Patient is then shown the availability of the Doctor ( the days -> time ) and is able to book directly into the calendar of the doctor.
 The Patient should see a calendar pop-up for the specific Doctor
 
-**2. Sprint Planning Meeting**
+## 2. Sprint Planning Meeting
 
 SDP Sprint Planning Meeting w Rylan
 
@@ -257,7 +254,7 @@ Minutes
 Rylan Perumal listed the PBIs that need to be completed for this sprint. 
 Change booking system so doctors choose when they are available (think Calendly)
 
-**3. Sprint Review Meeting **
+## 3. Sprint Review Meeting
 
 SDP Sprint Review Meeting w Rylan
 
@@ -285,7 +282,7 @@ Action Items:
 - Fix minor bugs
 
 
-**4. Sprint Retrospective Meeting**
+## 4. Sprint Retrospective Meeting
 
 
 SDP Sprint Retrospective Meeting w Team
@@ -305,7 +302,34 @@ Response + action plan.
 Minutes
 1. Nthabiseng Mabetlela briefly spoke about the collective feedback from teammates.
 
+## [Daily Scrum] 
+https://drive.google.com/file/d/1Pwx3XJfQA1NRwDp2KC3X-ea4W-FYQXEM/view?usp=sharing
+
+## Sprint 4
 
 
- [Daily Scrum] https://drive.google.com/file/d/1Pwx3XJfQA1NRwDp2KC3X-ea4W-FYQXEM/view?usp=sharing
 
+## 4. Sprint Retrospective Meeting
+
+
+SDP Sprint Retrospective Meeting w Team
+
+Date: 02 November 2021
+Time: 11h00 - 11h30
+
+Project: Mobile Patient Tracker -- website version
+Github: https://github.com/freezy04/MobiDoc
+Taiga: https://tree.taiga.io/project/gabetidy-runtime-terror-16/timeline 
+
+
+Agenda
+Handing out Google Doc feedback forms.
+Response + action plan.
+
+Minutes
+1. Nthabiseng Mabetlela briefly spoke about the collective feedback from teammates.
+
+
+
+## [Daily Scrum] 
+https://drive.google.com/file/d/1Pwx3XJfQA1NRwDp2KC3X-ea4W-FYQXEM/view?usp=sharing

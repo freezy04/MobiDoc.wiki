@@ -305,9 +305,99 @@ Minutes
 ## [Daily Scrum] 
 https://drive.google.com/file/d/1Pwx3XJfQA1NRwDp2KC3X-ea4W-FYQXEM/view?usp=sharing
 
+
 ## Sprint 4
 
+## 1. Backlog Refinement Meeting
 
+BACKLOG REFINEMENT MEETING
+
+Date: 15 October 2021
+
+Time: 13h00 - 13h30
+
+ AGENDA 
+
+
+1. Backlog refinement meeting -- adding 2 or 3 user stories 
+
+PRESENT: All members
+
+MINUTES
+
+Creating user stories on Taiga.
+Delegating tasks to members and assigning them on Taiga.
+Planning team meetings between different divisions such as backend and frontend as well as document.
+Reviewing the Sprint Review Meeting with Rylan.
+Refining the remaining backlog items.
+
+## 2. Sprint Review Meeting
+
+SDP Sprint Planning Meeting w Rylan
+
+Date: 14 October 2021
+Time: 12h00 - 12h30
+
+Project: Mobile Patient Tracker -- website version
+Github: https://github.com/freezy04/MobiDoc
+Taiga: https://tree.taiga.io/project/gabetidy-runtime-terror-16/timeline 
+
+Agenda
+Greetings and a brief talk about semester 3
+List of PBIs for Sprint 4
+Delegating tasks on Taiga
+
+Minutes
+Rylan Perumal confirmed that we were practiaclly done with all the PBIs he listed.
+Nthabiseng Mabetlela mentioned the user experience bugs that need to be fixed.
+Discussion of allocation of tasks
+Gabriel Tidy created the user stories 
+
+
+Action Items: 
+Tasks for each user story.
+Completion of task
+
+
+Potential PBIs from Team:
+
+Missed appointments (If the Consultation Form is not filled out and it is past the date of appointment, then the Appointment status changes to missed)
+Cancel appointment through the calendar 
+Doctor complete through the calendar 
+Email notification when doctor/patient registers
+Restructure nav bar - fewer tabs + zoom out to fit different screens
+Forget Password feature
+Search bar enhanced (fancy) 
+Add the COVID information on each page link to the official ZA page
+Bugs to be fixed:
+Popup should hover over a selected card
+UI for the book appointment (after selecting the time)
+A pointer needs to be seen when you click on the Logout 
+Clicking enter key when logging in and registering 
+
+
+## 3. Sprint Review Meeting
+
+## 3. Sprint Review Meeting
+
+SDP Sprint Review Meeting w Rylan
+
+Date: 29 October 2021
+Time: 12h30 - 12h55
+
+Project: Mobile Patient Tracker -- website version
+Github: https://github.com/freezy04/MobiDoc
+Taiga: https://tree.taiga.io/project/gabetidy-runtime-terror-16/timeline 
+
+
+Agenda
+Brief introduction 
+Presentation of work done so far
+
+
+Minutes
+Nthabiseng Mabetlela gave a brief introduction to the project.
+Kgosi Gabaocwe began the presentation. 
 
 ## 4. Sprint Retrospective Meeting
 

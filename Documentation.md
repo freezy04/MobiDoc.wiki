@@ -348,7 +348,7 @@ List of PBIs for Sprint 4
 Delegating tasks on Taiga
 
 Minutes
-Rylan Perumal confirmed that we were practiaclly done with all the PBIs he listed.
+Rylan Perumal confirmed that we were practically done with all the PBIs he listed.
 Nthabiseng Mabetlela mentioned the user experience bugs that need to be fixed.
 Discussion of allocation of tasks
 Gabriel Tidy created the user stories 

@@ -420,4 +420,4 @@ Minutes
 
 
 ## [Daily Scrum] 
-https://drive.google.com/file/d/1u1lmOyVg2o_JP2o6yd5ISiyYfcwPHRhr/view?usp=sharing
+https://drive.google.com/file/d/1bgVNlqfHlox6nYplo279Gyce3tClc0Iy/view?usp=sharing

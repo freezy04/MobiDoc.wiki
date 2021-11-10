@@ -32,7 +32,7 @@ A component diagram, also known as a UML component diagram, describes the organi
 
 ### *Activity Diagram*
 
-<img src = "https://drive.google.com/uc?export=view&id=12BSvHwJdV1IZ-3uOk9MQR3SuxF60OPhE" width = "50%" height = "50%" />
+<img src = "https://drive.google.com/uc?export=view&id=1fsnFRZqcIg4TURdwYfuOgD8EysoIw-RN" width = "50%" height = "50%" />
 
 Activity Diagrams are used to illustrate the flow of control in a system and refer to the steps involved in the execution of a use case. They model sequential and concurrent activities using activity diagrams. Essentially, the diagrams depict workflows visually using an activity diagram. An activity diagram focuses on the condition of flow and the sequence in which it happens. As designers, we describe or depict what causes a particular event using an activity diagram. An activity diagram portrays the control flow from a start point to a finish point showing the various decision paths that exist while the activity is being executed. 
 

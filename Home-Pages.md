@@ -1,8 +1,24 @@
-**Patient:**
+# Patient
 
-<img src = "https://drive.google.com/uc?export=view&id=1uhs5kipJxq8_nO7Cl0S7cab3w7DNbRQA" width = '50%' height = "50%"/>
+### All Appointments
 
-**Doctor:**
+<img src = "https://drive.google.com/uc?export=view&id=1h3aN1gyxrujwmu2VZV1T9d3CyOXsabhj" width = '50%' height = "50%"/>
+
+### Upcoming Appointments
+
+<img src = "https://drive.google.com/uc?export=view&id=1kGO7i8EyZdkIN-2ZfKUMNctPXNIN4EG5" width = '50%' height = "50%"/>
+
+### Completed Appointments
+
+<img src = "https://drive.google.com/uc?export=1DlcraEUickoq7IpuoONcoDz8c-dyuWln" width = '50%' height = "50%"/>
+
+### Canceled Appointments
+
+<img src = "https://drive.google.com/uc?export=view&id=1HGtIZ0YkdQA_p-1AhtakepKKez0P98yo" width = '50%' height = "50%"/>
+
+
+
+# Doctor
 
 <img src = "https://drive.google.com/uc?export=view&id=1cwQSmC6tZL_1lsNg_Ff-ZwVOQokvE0u3" width = '50%' height = "50%"/>
 

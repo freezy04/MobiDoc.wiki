@@ -1,6 +1,6 @@
 **Patient:**
 
-<img src = "https://drive.google.com/uc?export=view&id=1jDisZPQZFHsm1GZCZWvQQzEVuaLHQy9j" width = "50%" height = "50%" />
+<img src = "https://drive.google.com/uc?export=view&id=19SdA6bvFSc9ds29lAPn_LlzGF3gGuGqi" width = "50%" height = "50%" />
 
 **Doctor:**
 
